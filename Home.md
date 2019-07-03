@@ -5,3 +5,4 @@
 * [JSON data to HTML table] (https://www.encodedna.com/javascript/populate-json-data-to-html-table-using-javascript.htm)
 * [Excel to React] (https://stackoverflow.com/questions/46653807/importing-data-from-excel-and-displaying-in-a-react-component?noredirect=1&lq=1)
 * [serving JSON to React using Node.js] (https://medium.com/@maison.moa/setting-up-an-express-backend-server-for-create-react-app-bc7620b20a61)
+* https://www.freecodecamp.org/news/create-a-react-frontend-a-node-express-backend-and-connect-them-together-c5798926047c/
