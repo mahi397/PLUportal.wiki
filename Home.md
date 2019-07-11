@@ -6,3 +6,5 @@
 * [Excel to React] (https://stackoverflow.com/questions/46653807/importing-data-from-excel-and-displaying-in-a-react-component?noredirect=1&lq=1)
 * [serving JSON to React using Node.js] (https://medium.com/@maison.moa/setting-up-an-express-backend-server-for-create-react-app-bc7620b20a61)
 * https://www.freecodecamp.org/news/create-a-react-frontend-a-node-express-backend-and-connect-them-together-c5798926047c/
+* https://codesandbox.io/s/bootstrap-4-react-template-u8ugk
+* https://codesandbox.io/s/7lzx1
