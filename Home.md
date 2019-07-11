@@ -8,3 +8,5 @@
 * https://www.freecodecamp.org/news/create-a-react-frontend-a-node-express-backend-and-connect-them-together-c5798926047c/
 * https://codesandbox.io/s/bootstrap-4-react-template-u8ugk
 * https://codesandbox.io/s/7lzx1
+* https://medium.com/@samanthaneal/how-to-convert-excel-to-json-with-node-js-31f18d1231d3
+* https://www.youtube.com/watch?v=039yEMrZfEc
